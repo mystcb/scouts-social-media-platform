@@ -769,8 +769,32 @@ This is an educational project. Contributions should focus on:
 
 ## License
 
-Educational use only. Not for commercial distribution.
+This project is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+You are free to:
+- Use this software for any purpose, including commercial use
+- Modify and adapt the code
+- Distribute and share the software
+
+Under the following terms:
+- **Attribution**: You must give appropriate credit, provide a link to the license, and indicate if changes were made
+
+See the [LICENSE](LICENSE) file for full details.
 
 ## Acknowledgments
 
 Built for Scouts to learn about social media in a safe, controlled environment.
+
+### Attribution
+
+If you use this project, please provide attribution by:
+- Including a link to this repository
+- Mentioning the original author in your documentation or credits
+- Indicating any modifications you've made
+
+Example attribution:
+```
+Based on Scouts Social Platform by [Your Name]
+https://github.com/[your-username]/scouts-social-platform
+Licensed under CC BY 4.0
+```
