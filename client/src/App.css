@@ -1,0 +1,165 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Offline Banner */
+.offline-banner {
+  background-color: #ff9800;
+  color: white;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 101;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.offline-icon {
+  font-size: 18px;
+}
+
+.offline-text {
+  text-align: center;
+}
+
+/* Header */
+.header {
+  background-color: white;
+  border-bottom: 1px solid var(--border-color);
+  padding: 12px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.header-logo {
+  display: flex;
+  align-items: center;
+}
+
+.header-logo .logo {
+  height: 40px;
+  width: auto;
+}
+
+.header h1 {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--primary-color);
+}
+
+/* Connection Status */
+.connection-status {
+  font-size: 16px;
+  cursor: help;
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  background-color: var(--surface-color);
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  background-color: var(--background-color);
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.nav button {
+  padding: 8px 16px;
+  min-width: auto;
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+  font-weight: 700;
+}
+
+.nav button:hover {
+  background-color: var(--hover-color);
+}
+
+/* Orientation-specific adjustments */
+.app.landscape .header {
+  padding: 8px 16px;
+}
+
+.app.landscape .header-logo .logo {
+  height: 32px;
+}
+
+.app.landscape .header h1 {
+  font-size: 18px;
+}
+
+.app.landscape .nav button {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+/* Responsive navigation for small screens */
+@media (max-width: 480px) {
+  .header {
+    flex-wrap: wrap;
+  }
+  
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 8px;
+  }
+  
+  .nav button {
+    flex: 1;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+
+/* Landscape mode with limited height */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  .header {
+    padding: 6px 12px;
+  }
+  
+  .header-logo .logo {
+    height: 28px;
+  }
+  
+  .header h1 {
+    font-size: 16px;
+  }
+  
+  .nav button {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+  
+  .compose-fab {
+    width: 48px;
+    height: 48px;
+    bottom: 12px;
+    right: 12px;
+    font-size: 20px;
+  }
+}

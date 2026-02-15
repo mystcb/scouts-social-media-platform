@@ -1,0 +1,64 @@
+.feed-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding-bottom: 80px; /* Space for compose button */
+  position: relative;
+}
+
+/* Pull-to-refresh indicator */
+.pull-to-refresh-indicator {
+  position: absolute;
+  top: -60px;
+  left: 0;
+  right: 0;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.2s ease-out, opacity 0.2s ease-out;
+  pointer-events: none;
+}
+
+.pull-to-refresh-indicator .spinner {
+  width: 24px;
+  height: 24px;
+  border-width: 3px;
+}
+
+.posts-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.empty-feed {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-secondary);
+}
+
+.load-more {
+  padding: 20px;
+  text-align: center;
+}
+
+.load-more button {
+  width: 100%;
+  max-width: 300px;
+}
+
+/* Responsive adjustments for feed */
+@media (max-width: 480px) {
+  .feed-container {
+    padding-bottom: 100px; /* More space for FAB on small screens */
+  }
+}
+
+/* Landscape orientation adjustments */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  .feed-container {
+    padding-bottom: 60px;
+  }
+}

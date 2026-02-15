@@ -1,0 +1,97 @@
+.admin-interface {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.admin-header {
+  background: #7413dc !important;
+  color: white !important;
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(116, 19, 220, 0.2);
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 200px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid rgba(116, 19, 220, 0.1);
+  border-top-color: #7413dc !important;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.error-message {
+  background: #fee;
+  color: #c33;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+.dismiss-error {
+  background: none;
+  border: none;
+  color: #c33;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .admin-interface {
+    color: #e0e0e0 !important;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .admin-interface {
+    padding: 12px;
+  }
+
+  .admin-header {
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+
+  .admin-header h1 {
+    font-size: 24px;
+  }
+}

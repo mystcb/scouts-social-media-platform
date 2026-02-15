@@ -1,0 +1,98 @@
+/* Floating theme toggle (legacy - kept for backwards compatibility) */
+.theme-toggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 1000;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.theme-toggle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.theme-toggle:active {
+  transform: scale(0.95);
+}
+
+/* Inline theme toggle for navigation */
+.theme-toggle-inline {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 8px 16px;
+  min-height: var(--touch-target-size);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-toggle-inline:hover {
+  background-color: var(--surface-color);
+}
+
+.theme-toggle-inline:active {
+  transform: scale(0.98);
+}
+
+.theme-label {
+  font-size: 14px;
+}
+
+/* Adjust position on mobile to avoid overlapping with content */
+@media (max-width: 480px) {
+  .theme-toggle {
+    top: 12px;
+    right: 12px;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    font-size: 20px;
+  }
+  
+  .theme-toggle-inline {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  
+  /* Show label on mobile */
+  .theme-label {
+    display: inline;
+    font-size: 13px;
+  }
+}
+
+/* In landscape mode, position it differently to save vertical space */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  .theme-toggle {
+    top: 8px;
+    right: 8px;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+    font-size: 18px;
+  }
+}

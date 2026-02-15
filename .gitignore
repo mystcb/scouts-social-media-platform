@@ -1,0 +1,349 @@
+# ============================================================================
+# SECURITY-SENSITIVE FILES - NEVER COMMIT THESE
+# ============================================================================
+
+# Environment variables and secrets
+.env
+.env.*
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+.flaskenv
+client/.env
+client/.env.*
+client/.env.local
+
+# API keys and credentials
+**/secrets.json
+**/secrets.yml
+**/secrets.yaml
+**/config/secrets.*
+api-keys.json
+credentials.json
+service-account*.json
+
+# Certificates and private keys
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+*.der
+*.csr
+*.cer
+
+# SSH keys
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.ppk
+
+# Database files - Contains user data, passwords, posts
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+server/scouts_social.db
+
+# Session and authentication tokens
+*.session
+.flask_session/
+flask_session/
+sessions/
+
+# Backup files that might contain sensitive data
+*.sql
+*.dump
+*.backup
+*.bak
+
+# ============================================================================
+# USER-GENERATED CONTENT
+# ============================================================================
+
+# Uploads - User videos and avatars (potentially sensitive)
+uploads/videos/*
+uploads/avatars/*
+!uploads/videos/.gitkeep
+!uploads/avatars/.gitkeep
+
+# ============================================================================
+# PYTHON
+# ============================================================================
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.virtualenv/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Flask specific
+instance/
+.webassets-cache
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+*.cover
+.cache
+nosetests.xml
+coverage.xml
+*.coveragerc
+
+# ============================================================================
+# NODE.JS / REACT / VITE
+# ============================================================================
+
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+out/
+.next/
+.vercel/
+.netlify/
+client/dist/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Caches
+.npm
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.cache/
+.vite/
+.rollup.cache/
+
+# TypeScript
+*.tsbuildinfo
+.tsbuildinfo
+
+# Testing
+coverage/
+*.lcov
+.jest/
+.nyc_output/
+
+# Storybook
+storybook-static/
+
+# Webpack
+.webpack/
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Optional files
+*.local
+
+# ============================================================================
+# IDE AND EDITORS
+# ============================================================================
+
+# VSCode
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs (PyCharm, WebStorm, IntelliJ)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# Visual Studio
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ============================================================================
+# OPERATING SYSTEMS
+# ============================================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+.nfs*
+
+# ============================================================================
+# LOGS AND TEMPORARY FILES
+# ============================================================================
+
+# Logs
+*.log
+logs/
+*.log.*
+app.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*~
+tmp/
+temp/
+
+# ============================================================================
+# DEPLOYMENT AND CLOUD
+# ============================================================================
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Serverless
+.serverless/
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+
+# AWS
+.aws/
+*.zip
+
+# Heroku
+.herokuapp/
+
+# ============================================================================
+# KIRO AI ASSISTANT
+# ============================================================================
+
+.kiro/
+
+# ============================================================================
+# MISCELLANEOUS
+# ============================================================================
+
+# Lock files (optional - team decision)
+# Uncomment if you want to ignore lock files
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Output of 'npm pack'
+*.tgz
+
+# Optional REPL history
+.node_repl_history
+
+# Tern port file
+.tern-port
+
+# Stores VSCode versions used for testing
+.vscode-test

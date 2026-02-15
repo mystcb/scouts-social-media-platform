@@ -1,0 +1,263 @@
+.user-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: #2a2a2a !important;
+  border: 1px solid #404040 !important;
+  border-radius: 12px;
+  transition: box-shadow 0.2s ease;
+  font-family: 'Nunito Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.user-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.user-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.avatar-placeholder {
+  background: #7413dc !important;
+  color: white !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+.user-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.user-info h3 {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: 'Nunito Sans', sans-serif;
+  color: #ffffff !important;
+}
+
+.join-date {
+  margin: 0;
+  font-size: 14px;
+  color: #b0b0b0 !important;
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+.user-role {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.user-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.role-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  font-family: 'Nunito Sans', sans-serif;
+  text-transform: capitalize;
+}
+
+.role-badge.scout {
+  background: #1b5e20 !important;
+  color: #a5d6a7 !important;
+}
+
+.role-badge.leader {
+  background: #4a148c !important;
+  color: #ce93d8 !important;
+}
+
+.role-toggle-btn {
+  padding: 8px 16px;
+  background: #7413dc !important;
+  color: white !important;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Nunito Sans', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.role-toggle-btn:hover {
+  background: #5f0fb8 !important;
+}
+
+.role-toggle-btn:active {
+  transform: scale(0.98);
+}
+
+.delete-btn {
+  padding: 8px 16px;
+  background: #c62828 !important;
+  color: white !important;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Nunito Sans', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #b71c1c !important;
+}
+
+.delete-btn:active {
+  transform: scale(0.98);
+}
+
+.edit-btn,
+.save-btn,
+.cancel-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Nunito Sans', sans-serif;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.edit-btn {
+  background: #2196F3 !important;
+  color: white !important;
+}
+
+.edit-btn:hover {
+  background: #1976D2 !important;
+}
+
+.save-btn {
+  background: #4CAF50 !important;
+  color: white !important;
+}
+
+.save-btn:hover {
+  background: #45a049 !important;
+}
+
+.cancel-btn {
+  background: #757575 !important;
+  color: white !important;
+}
+
+.cancel-btn:hover {
+  background: #616161 !important;
+}
+
+.username-handle {
+  color: #888 !important;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.user-detail {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #b0b0b0 !important;
+}
+
+.user-detail strong {
+  color: #e0e0e0 !important;
+}
+
+.edit-form {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e0e0e0 !important;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  padding: 8px;
+  background: #1a1a1a !important;
+  border: 1px solid #404040 !important;
+  border-radius: 6px;
+  color: #ffffff !important;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 14px;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: #7413dc !important;
+}
+
+.form-field textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .user-card {
+    flex-wrap: wrap;
+    padding: 16px;
+  }
+
+  .user-avatar {
+    width: 50px;
+    height: 50px;
+  }
+
+  .user-info {
+    flex: 1 1 100%;
+    order: 2;
+    margin-top: 12px;
+  }
+
+  .user-role {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .user-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .role-toggle-btn,
+  .delete-btn {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+}
